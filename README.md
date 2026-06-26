@@ -19,12 +19,17 @@ An end-to-end Machine Learning pipeline that detects fraudulent credit card tran
 - python3 and pip
 
 ### **1. Install Dependencies**
-```bash
+```
 pip install streamlit numpy pandas scikit-learn
+```
 2. Run the Application
+```
 streamlit run fraud_pipeline.py
-This will automatically launch the interactive web dashboard in your default browser at http://localhost:8501.💡 How It Works
-Adjust the sliders in the sidebar (e.g., crank the transaction amount to $800, change the time to 3:00 AM, and increase the distance from home).
-The pipeline instantly standardizes your new input.
-The input is mathematically projected using the exact Eigenvector matrix calculated during training.
-The Random Forest evaluates the reduced data and updates the UI with the probability of fraud.
+```
+This will automatically launch the interactive web dashboard in your default browser at http://localhost:8501.
+
+💡 How It Works
+1. Adjust the sliders in the sidebar (e.g., crank the transaction amount to $800, change the time to 3:00 AM, and increase the distance from home).
+2. The pipeline instantly standardizes your new input.
+3. The input is mathematically projected using the exact Eigenvector matrix calculated during training.
+4. The Random Forest evaluates the reduced data and updates the UI with the probability of fraud.
